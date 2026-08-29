@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+*.log
+
+# GitHub Actions deploy workflow — pushing it requires a token with the
+# workflow scope. After running "gh auth refresh -s workflow", remove
+# this block and "git add -f .github" to enable auto-deploy via Actions.
+.github/
